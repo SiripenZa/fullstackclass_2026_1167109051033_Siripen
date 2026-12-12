@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+    <!-- External Style -->
+    <link rel="stylesheet" href="02_Style.css?v=2">
+    <!-- Internal Style-->
+    <style>
+        h1 {
+            color: #0000FF;
+        }
+
+        #myHeader {
+            color: #FF0000;
+        }
+
+        .my-class {
+            color: #00FF00;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid #0000FF;
+            padding: 5px;
+        }
+
+        /* Multiple Selector */
+        span, p {
+            font-size:40px;
+        }
+
+        /* Descendant Selector */
+        div h1 {
+            color: #00FF00;
+        }
+
+        div {
+            background-color: #F0F0F0; 
+            border: #0000FF 2px solid;
+            border-bottom: #FF0000 2px solid;
+            border-radius: 10px;
+            width: 50%;
+            height: 200px;
+            font-weight: bold;
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Position example */
+        #outerDiv {
+            position: relative;
+        }
+
+        #innerDiv {
+            position: absolute;
+            top: 10px;
+            left: 50px;
+        }
+
+        #staticDiv {
+            position: static !important;
+            top: 50px;
+            left: 100px;
+        }
+    </style>
+</head>
+    
+<body>
+    <div style="background-color:lightgray;width: 400px; height: 400px;"
+        id="outerDiv">
+        <div style="width:200px;height:200px;background-color: blue;">   </div>
+        <div style="background-color: #00FF00;width:300px; height: 300px;padding: 20px;margin:20px;text-align: center;"
+            id="innerDiv">
+            Hello World
+        </div>
+    </div>
+
+    <div id="staticDiv" style="background-color: #00FF00; width:100px;height:100px">
+        This is a static div element.
+    </div>
+
+    <!-- Descendant Selector -->
+    <div>
+        <h1>H1 inside div</h1>
+        <h2>H2 inside div</h2>
+    </div>
+
+    <span>Welcome to My Web Page</span>
+    <p>This is paragraph</p>
+
+    <!-- Inline Style -->
+    <!-- <h1 style="color:#FF0000">Welcome to My Web Page</h1> -->
+    <h1>Welcome to My Web Page 1</h1>
+    <h1>Welcome to My Web Page 2</h1>
+    <h1>Welcome to My Web Page 3</h1>
+    <h1>Welcome to My Web Page 4</h1>
+
+    <!-- Id Reference -->
+    <h1 id="myHeader">This is a header with an ID</h1>
+
+    <h1 class="my-class">Class Reference</h1>
+    <h1 class="my-class" id="myHeader">Class Reference 2</h1>
+    <br/>
+
+    <input type="text" placeholder="Enter your name" >
+    <br/>
+    <input type="number" placeholder="Enter your age" >
+
+</body>
+</html>

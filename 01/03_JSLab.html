@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Page</title>
+    <script src="04_JSLab.js"></script>
+    <script type="text/javascript">
+        var a = 10;
+        const b = 20;
+        let c = 30;
+
+        //Reassigning example
+        //a = 20;
+        //XXX Constant cannot be reassigned
+        //b = 30;  /*จะเกิด error เพราะเป็น const*/
+
+        //if (true) {
+        //    let c = 40;
+        //    console.log(c); // Output: 40
+        //}
+        //if (true) {
+        //    var a = 40;
+        //    console.log(a); // Output: 40
+        //}
+        //alert("Outside block: a = " + a);
+
+        //Data type example
+        let num = 10; // Number
+        let str = "Hello"; // String
+        let isTrue = true; // Boolean
+        let obj = { name: "John", age: 30 }; // Object
+        let arr = [1, 2, 3]; // Array
+
+        //alert(obj.name); // Output: John
+        //alert(obj["name"]); // Output: John
+        //alert(arr[0]); // Output: 1
+
+        //operators example
+        // let x = 10;
+        // let y = 5;
+        // alert(x + y); // Output: 15
+
+        // //conditional statement example
+        // if (x > y) {
+        //     alert("x is greater than y");
+        // } else {
+        //     alert("x is not greater than y");
+        // }
+
+        //document.getElementById("operand1").value = 10; 
+        function calculate() {
+            const operand1 = parseFloat(document.getElementById("operand1").value);
+            const operand2 = parseFloat(document.getElementById("operand2").value);
+            const operator = document.getElementById("operator").value;
+            let result;
+
+            switch (operator) {
+                case "+":
+                    result = operand1 + operand2;
+                    break;
+                case "-":
+                    result = operand1 - operand2;
+                    break;
+                case "*":
+                    result = operand1 * operand2;
+                    break;
+                case "/":
+                    if (operand2 !== 0) {
+                        result = operand1 / operand2;
+                    } else {
+                        alert("Cannot divide by zero");
+                        return;
+                    }
+                    break;
+                default:
+                    alert("Invalid operator");
+                    return;
+            }
+
+            document.getElementById("result").value = result;
+            document.getElementById("calculateHistory").innerHTML += 
+                "<p>" + operand1 + " " + operator + " " + operand2 + " = " + result + "</p>";
+        }
+    </script>
+</head>
+
+<body>
+    <input type="number" id="operand1" placeholder="Enter first number">
+    &nbsp;
+    <select id="operator">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+    &nbsp;
+    <input type="text" id="result" placeholder="Result" readonly>
+    <button onclick="calculate()">Calculate</button>
+
+    <h1>Welcome to my web page</h1>
+    <p>This is a  paragraph.</p>
+</body>
+</html>
