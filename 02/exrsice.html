@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siripen Phonsamrong – CV</title>
+<style>
+  :root {
+    --bg: #edf3e8;
+    --paper: #ffffff;
+    --side: #6f873e;
+    --side-text: #f7faef;
+    --ink: #26301f;
+    --muted: #66705a;
+    --accent: #7e9844;
+    --line: #d9e1d0;
+    --chip: #edf2df;
+    --shadow: rgba(74, 96, 45, .18);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 16px;
+    background: var(--bg); color: var(--ink);
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    background-image:
+      radial-gradient(circle at 12% 18%, rgba(174, 192, 132, .24) 0 3px, transparent 4px),
+      radial-gradient(circle at 88% 76%, rgba(174, 192, 132, .18) 0 5px, transparent 6px);
+  }
+  .page {
+    max-width: 960px; margin: 0 auto;
+    display: grid; grid-template-columns: 300px 1fr;
+    background: var(--paper); border-radius: 22px; overflow: hidden;
+    box-shadow: 0 10px 40px var(--shadow);
+  }
+  aside {
+    position: relative; overflow: hidden;
+    background: var(--side); color: var(--side-text); padding: 36px 28px;
+  }
+  aside::before,
+  aside::after {
+    content: "";
+    position: absolute;
+    width: 90px; height: 42px;
+    border: 2px solid rgba(238, 244, 220, .18);
+    border-radius: 100% 0 100% 0;
+    transform: rotate(-28deg);
+  }
+  aside::before { top: 42px; right: -58px; }
+  aside::after { bottom: 28px; left: -48px; transform: rotate(145deg); }
+  .photo {
+    width: 140px; height: 140px; border-radius: 50%;
+    background: #596d37 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='38' r='18' fill='%23cbd8a6'/%3E%3Cpath d='M14 100c0-22 16-38 36-38s36 16 36 38z' fill='%23cbd8a6'/%3E%3C/svg%3E") center/cover;
+    border: 4px solid #cbd8a6;
+    outline: 5px solid rgba(203, 216, 166, .22);
+    margin: 0 auto 20px;
+    box-shadow: 0 8px 22px rgba(38, 48, 31, .22);
+  }
+  /* To use your own photo: replace the url(...) above with url("photo.jpg") */
+  h1 { font-size: 1.6rem; margin: 0; text-align: center; }
+  .role {
+    display: inline-block;
+    position: relative; left: 50%; transform: translateX(-50%);
+    text-align: center; color: #4d5e31;
+    background: #dce7bd; margin: 4px 0 28px;
+    padding: 3px 16px; border-radius: 999px;
+  }
+  aside h2 { font-size: 1rem; margin: 0 0 10px; color: #fff; }
+  .contact { list-style: none; padding: 0; margin: 0; }
+  .contact li { margin-bottom: 10px; }
+  .contact a { color: var(--side-text); text-decoration: none; border-bottom: 1px solid #aebc82; word-break: break-all; }
+  .contact a:hover, .contact a:focus-visible { color: #fff; border-color: #fff; outline: none; }
+  .contact span { display: block; font-size: .8rem; color: #d2ddb4; }
+  main { padding: 36px 40px; }
+  section { margin-bottom: 30px; }
+  main h2 {
+    font-size: 1.2rem; margin: 0 0 14px; padding-bottom: 6px;
+    border-bottom: 2px dashed var(--line); color: var(--accent);
+  }
+  main h2::before { content: "✿ "; font-size: .78em; }
+  .item { margin-bottom: 14px; }
+  .item strong { display: block; }
+  .item small { color: var(--muted); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+  .chips li {
+    background: var(--chip); color: var(--accent);
+    padding: 5px 14px 5px 12px; border: 1px solid var(--line);
+    border-radius: 999px 999px 999px 14px;
+    font-size: .9rem; font-weight: 600;
+  }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .project {
+    border: 1px solid var(--line); border-top: 5px solid var(--accent);
+    border-radius: 14px 14px 18px 18px; padding: 14px;
+    background: linear-gradient(145deg, var(--paper), var(--chip));
+  }
+  .project:nth-child(2) { border-top-color: #b3c479; }
+  .project h3 { margin: 0 0 6px; font-size: 1rem; }
+  .project h3 a { color: var(--ink); text-decoration: none; }
+  .project h3 a:hover, .project h3 a:focus-visible { color: var(--accent); text-decoration: underline; }
+  .project p { margin: 0; font-size: .92rem; color: var(--muted); }
+  .print-btn {
+    display: block; margin: 24px auto 0; padding: 12px 28px;
+    background: var(--accent); color: #fff; border: 0; border-radius: 999px;
+    font-size: 1rem; font-weight: 600; cursor: pointer;
+  }
+  .print-btn:hover { background: #687e38; }
+  .print-btn:focus-visible { outline: 3px solid #cbd8a6; outline-offset: 3px; }
+  .contact-section {
+    max-width: 960px;
+    margin: 24px auto 0;
+    padding: 36px 40px;
+    background: var(--paper);
+    border-radius: 22px;
+    box-shadow: 0 10px 40px var(--shadow);
+  }
+  .contact-section h2 {
+    margin: 0 0 18px;
+    color: var(--accent);
+  }
+  .contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .form-field { display: flex; flex-direction: column; }
+  .form-field.full { grid-column: 1 / -1; }
+  .contact-form label {
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+  }
+  .contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+  }
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    outline: 3px solid rgba(126, 152, 68, .18);
+    border-color: var(--accent);
+  }
+  .contact-form .invalid {
+    border-color: #c94b4b;
+  }
+  .error-message {
+    min-height: 18px;
+    color: #b63b3b;
+    font-size: .82rem;
+  }
+  .send-btn {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin: 0;
+  }
+
+  @media (max-width: 760px) {
+    .page { grid-template-columns: 1fr; }
+    main { padding: 28px 24px; }
+    .projects { grid-template-columns: 1fr; }
+    .contact-section { padding: 28px 24px; }
+    .contact-form { grid-template-columns: 1fr; }
+    .form-field.full,
+    .send-btn { grid-column: 1; }
+  }
+  @media print {
+    :root { --bg: #fff; --paper: #fff; --ink: #26301f; --muted: #66705a; --line: #d9e1d0; }
+    body { background: #fff; padding: 0; }
+    .page { box-shadow: none; border-radius: 0; max-width: none; }
+    aside { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .print-btn { display: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <aside>
+      <div class="photo" role="img" aria-label="Profile photo"></div>
+      <h1>Siripen Phonsamrong</h1>
+      <p class="role">Student</p>
+      <h2>Contact</h2>
+      <ul class="contact">
+        <li><span>Email</span><a href="mailto:mild.mild2610@gmail.com">mild.mild2610@gmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/%E0%B8%A8%E0%B8%B4%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%9E%E0%B9%87%E0%B8%8D-%E0%B8%9E%E0%B8%A5%E0%B8%AA%E0%B9%8D%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%87-6a6322449/">linkedin.com/in/siripen-phonsamrong</a></li>
+        <li><span>GitHub</span><a href="https://github.com/SiripenZa">github.com/SiripenZa</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <section>
+        <h2>Education</h2>
+        <div class="item">
+          <strong>Bachelor’s Degree in Computer Science</strong>
+          Faculty of Science and Technology
+          <small>Rajamangala University of Technology Thanyaburi</small>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <ul class="chips">
+          <li>Python</li>
+          <li>Design</li>
+          <li>AI</li>
+          <li>Teamwork</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="projects">
+          <div class="project">
+            <h3><a href="https://github.com/SiripenZa/klong6cafe" target="_blank" rel="noopener noreferrer">Klong 6 Cafe</a></h3>
+            <p>A cafe project created as part of my web development practice.</p>
+          </div>
+          <div class="project">
+            <h3><a href="https://github.com/SiripenZa/Iris_Streamlit" target="_blank" rel="noopener noreferrer">Iris Streamlit</a></h3>
+            <p>An interactive machine learning application built with Streamlit.</p>
+          </div>
+          <div class="project">
+            <h3><a href="https://github.com/SiripenZa/Lertao-Cake" target="_blank" rel="noopener noreferrer">Lertao Cake</a></h3>
+            <p>A web project for a cake shop with a simple, user-friendly presentation.</p>
+          </div>
+          <div class="project">
+            <h3><a href="https://github.com/SiripenZa/Collaborative-Goal-Tracking-System" target="_blank" rel="noopener noreferrer">Collaborative Goal Tracking System</a></h3>
+            <p>A system for teams to collaborate and track progress toward shared goals.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <section class="contact-section" id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form" id="contact-form" novalidate>
+      <div class="form-field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <span class="error-message" id="name-error"></span>
+      </div>
+
+      <div class="form-field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <span class="error-message" id="email-error"></span>
+      </div>
+
+      <div class="form-field full">
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" required>
+        <span class="error-message" id="subject-error"></span>
+      </div>
+
+      <div class="form-field full">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+        <span class="error-message" id="message-error"></span>
+      </div>
+
+      <button class="print-btn send-btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <button class="print-btn" onclick="window.print()">Print / PDF</button>
+  <script>
+    const contactForm = document.getElementById("contact-form");
+    const requiredFields = {
+      name: "Please enter your name.",
+      email: "Please enter your email.",
+      subject: "Please enter a subject.",
+      message: "Please enter your message."
+    };
+
+    function setFieldError(fieldId, message) {
+      const field = document.getElementById(fieldId);
+      document.getElementById(fieldId + "-error").textContent = message;
+      field.classList.toggle("invalid", Boolean(message));
+    }
+
+    Object.keys(requiredFields).forEach((fieldId) => {
+      document.getElementById(fieldId).addEventListener("input", () => setFieldError(fieldId, ""));
+    });
+
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      let isValid = true;
+
+      Object.keys(requiredFields).forEach((fieldId) => {
+        const field = document.getElementById(fieldId);
+        if (!field.value.trim()) {
+          setFieldError(fieldId, requiredFields[fieldId]);
+          isValid = false;
+        } else {
+          setFieldError(fieldId, "");
+        }
+      });
+
+      const email = document.getElementById("email");
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (email.value.trim() && !emailPattern.test(email.value.trim())) {
+        setFieldError("email", "Please enter a valid email address.");
+        isValid = false;
+      }
+
+      if (isValid) {
+        alert("ส่งข้อความเสร็จสิ้น");
+        contactForm.reset();
+      }
+    });
+  </script>
+</body>
+</html>
